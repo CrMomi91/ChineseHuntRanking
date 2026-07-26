@@ -941,7 +941,10 @@
       "time": null
     },
     "SECO2": null,
-    "P&KU3b": null,
+    "P&KU3b": {
+      "rank": 77,
+      "time": "184:52:56"
+    },
     "CCBC17": null
   },
   "反卷": {
@@ -1130,7 +1133,10 @@
       "rank": 7,
       "time": "43:44"
     },
-    "P&KU3b": null,
+    "P&KU3b": {
+      "rank": 56,
+      "time": "157:58:11"
+    },
     "CCBC17": null
   },
   "Puzzlesweeper": {
@@ -1466,7 +1472,10 @@
       "rank": 46,
       "time": "88:35"
     },
-    "P&KU3b": null,
+    "P&KU3b": {
+      "rank": 72,
+      "time": "181:30:26"
+    },
     "CCBC17": null
   },
   "一车面包人": {
@@ -1631,7 +1640,10 @@
     "US-TC": null,
     "ZJUPH1": null,
     "SECO2": null,
-    "P&KU3b": null,
+    "P&KU3b": {
+      "rank": 110,
+      "time": "209:37:05"
+    },
     "CCBC17": null
   },
   "有道法体育慕课答案": {
