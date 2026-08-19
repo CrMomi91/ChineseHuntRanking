@@ -54,7 +54,10 @@
       "rank": 1,
       "time": "52:57:04"
     },
-    "CCBC17": null
+    "CCBC17": {
+      "rank": 2,
+      "time": "43.58"
+    }
   },
   "灵境TES": {
     "P&KU1": {
@@ -117,7 +120,10 @@
       "rank": 4,
       "time": "70:11:52"
     },
-    "CCBC17": null
+    "CCBC17": {
+      "rank": 4,
+      "time": "49.73"
+    }
   },
   "识文解意的追迹者": {
     "P&KU1": {
@@ -227,7 +233,10 @@
     "ZJUPH1": null,
     "SECO2": null,
     "P&KU3b": null,
-    "CCBC17": null
+    "CCBC17": {
+      "rank": 5,
+      "time": "53.64"
+    }
   },
   "杂鱼": {
     "P&KU1": null,
@@ -260,7 +269,10 @@
       "rank": 5,
       "time": "74:03:27"
     },
-    "CCBC17": null
+    "CCBC17": {
+      "rank": 3,
+      "time": "44.93"
+    }
   },
   "Anonymous": {
     "P&KU1": null,
@@ -351,7 +363,10 @@
       "rank": 2,
       "time": "53:47:38"
     },
-    "CCBC17": null
+    "CCBC17": {
+      "rank": 9,
+      "time": "67.46"
+    }
   },
   "解谜怪盗团": {
     "P&KU1": {
@@ -408,7 +423,10 @@
       "rank": 7,
       "time": "74:12:26"
     },
-    "CCBC17": null
+    "CCBC17": {
+      "rank": 11,
+      "time": "70.84"
+    }
   },
   "海拉鲁野炊组": {
     "P&KU1": {
@@ -514,7 +532,10 @@
     "P&KU3b": {
       "staff": true
     },
-    "CCBC17": null
+    "CCBC17": {
+      "rank": 1,
+      "time": "40.48"
+    }
   },
   "闲散解谜！": {
     "P&KU1": {
@@ -561,7 +582,10 @@
       "rank": 16,
       "time": "93:31:15"
     },
-    "CCBC17": null
+    "CCBC17": {
+      "rank": 6,
+      "time": "59.82"
+    }
   },
   "喵喵喵": {
     "P&KU1": {
@@ -599,7 +623,10 @@
     },
     "SECO2": null,
     "P&KU3b": null,
-    "CCBC17": null
+    "CCBC17": {
+      "rank": 7,
+      "time": "61.42"
+    }
   },
   "zitmen": {
     "P&KU1": {
@@ -656,7 +683,10 @@
       "rank": 6,
       "time": "74:04:45"
     },
-    "CCBC17": null
+    "CCBC17": {
+      "rank": 8,
+      "time": "64.79"
+    }
   },
   "谜途旅人": {
     "P&KU1": null,
@@ -745,7 +775,10 @@
       "rank": 12,
       "time": "84:09:52"
     },
-    "CCBC17": null
+    "CCBC17": {
+      "rank": 16,
+      "time": "79.92"
+    }
   },
   "幼稚园的小猫咪": {
     "P&KU1": null,
@@ -793,7 +826,10 @@
       "time": "67:56"
     },
     "P&KU3b": null,
-    "CCBC17": null
+    "CCBC17": {
+      "rank": 17,
+      "time": "82.89"
+    }
   },
   "世界美食official": {
     "P&KU1": null,
@@ -843,7 +879,10 @@
       "time": "50:25"
     },
     "P&KU3b": null,
-    "CCBC17": null
+    "CCBC17": {
+      "rank": 13,
+      "time": "75.31"
+    }
   },
   "rusty lake rambler": {
     "P&KU1": null,
@@ -876,7 +915,10 @@
       "time": "36:44"
     },
     "P&KU3b": null,
-    "CCBC17": null
+    "CCBC17": {
+      "rank": 18,
+      "time": "84.72"
+    }
   },
   "天翔战队ZOO连者！": {
     "P&KU1": null,
@@ -945,7 +987,10 @@
       "rank": 77,
       "time": "184:52:56"
     },
-    "CCBC17": null
+    "CCBC17": {
+      "rank": 12,
+      "time": "73.86"
+    }
   },
   "反卷": {
     "P&KU1": null,
@@ -987,7 +1032,10 @@
     },
     "SECO2": null,
     "P&KU3b": null,
-    "CCBC17": null
+    "CCBC17": {
+      "rank": 22,
+      "time": "94.26"
+    }
   },
   "绿色圆圈": {
     "P&KU1": null,
@@ -1017,7 +1065,10 @@
       "rank": 22,
       "time": "114:55:59"
     },
-    "CCBC17": null
+    "CCBC17": {
+      "rank": 15,
+      "time": "79.44"
+    }
   },
   "何以为我": {
     "P&KU1": null,
@@ -1056,7 +1107,10 @@
       "rank": 23,
       "time": "115:52:44"
     },
-    "CCBC17": null
+    "CCBC17": {
+      "rank": 34,
+      "time": "105.76"
+    }
   },
   "凑不出": {
     "P&KU1": null,
@@ -1233,7 +1287,9 @@
       "rank": 8,
       "time": "75:17:12"
     },
-    "CCBC17": null
+    "CCBC17": {
+      "staff": true
+    }
   },
   "Cyfur": {
     "P&KU1": null,
@@ -1287,7 +1343,10 @@
       "rank": 11,
       "time": "79:40:15"
     },
-    "CCBC17": null
+    "CCBC17": {
+      "rank": 32,
+      "time": "105.33"
+    }
   },
   "耗": {
     "P&KU1": {
@@ -1374,7 +1433,10 @@
       "rank": 14,
       "time": "92:12:05"
     },
-    "CCBC17": null
+    "CCBC17": {
+      "rank": 14,
+      "time": "76.53"
+    }
   },
   "队名包含不适宜内容": {
     "P&KU1": null,
@@ -1428,7 +1490,10 @@
       "rank": 25,
       "time": "117:15:17"
     },
-    "CCBC17": null
+    "CCBC17": {
+      "rank": 19,
+      "time": "87.01"
+    }
   },
   "你在为难我胖虎": {
     "P&KU1": null,
@@ -1866,7 +1931,10 @@
     "ZJUPH1": null,
     "SECO2": null,
     "P&KU3b": null,
-    "CCBC17": null
+    "CCBC17": {
+      "rank": 31,
+      "time": "105.03"
+    }
   },
   "Hungergame": {
     "P&KU1": null,
@@ -1950,7 +2018,10 @@
       "rank": 10,
       "time": "79:09:36"
     },
-    "CCBC17": null
+    "CCBC17": {
+      "rank": 21,
+      "time": "91.58"
+    }
   },
   "给猫铲屎去了": {
     "P&KU1": null,
@@ -2004,6 +2075,45 @@
       "rank": 36,
       "time": "129:57:19"
     },
-    "CCBC17": null
+    "CCBC17": {
+      "rank": 33,
+      "time": "105.62"
+    }
+  },
+  "Celestial <Catellite>": {
+    "P&KU1": null,
+    "CCBC12": null,
+    "P&KU2": null,
+    "CCBCBA": null,
+    "MH2023": null,
+    "JH2024": null,
+    "P&KU3a": null,
+    "CCBC15": null,
+    "JUST1": null,
+    "GnPH": {
+      "rank": 31,
+      "time": "40:58:35"
+    },
+    "CCBC16": {
+      "rank": 23,
+      "time": "74:28"
+    },
+    "US-TC": {
+      "rank": 18,
+      "time": null
+    },
+    "ZJUPH1": {
+      "rank": 15,
+      "time": null
+    },
+    "SECO2": {
+      "rank": 12,
+      "time": "51.62"
+    },
+    "P&KU3b": null,
+    "CCBC17": {
+      "rank": 10,
+      "time": "70.04"
+    }
   }
 }

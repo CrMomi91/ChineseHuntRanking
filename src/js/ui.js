@@ -133,11 +133,12 @@ function renderLeaderboard(){
 function renderCard(team){
   var tr2=team._ranks||rankings[team.origName]||{},isSim=!!team._sim;
   var card=document.createElement('div');  card.className='card '+(isSim?'tsim':team.tier||'t4');
+  card.dataset.team=isSim?('__sim__'+team.name):(team.origName||team.name);
   var strip=document.createElement('div');strip.className='card-strip';card.appendChild(strip);
   var info=document.createElement('div');info.className='card-info';
   var sortVal=team[sortBy]||0;
   var sortValFmt=(sortBy==='count'||sortBy==='achCount')?sortVal:sortVal.toFixed(1);
-  [{c:'card-rank',v:team.rank},{c:'card-name',v:team.name},{c:'card-total',v:sortValFmt},{c:'card-front',v:team.frontSum.toFixed(1)},{c:'card-stable',v:team.stableAvg.toFixed(1)},{c:'card-count',v:team.count},{c:'card-ach',v:team.achCount}].forEach(function(it){var s=document.createElement('span');s.className=it.c;s.textContent=it.v;info.appendChild(s);});
+  [{c:'card-rank',v:team.rank},{c:'card-name',v:team.name},{c:'card-total',v:sortValFmt},{c:'card-front',v:team.frontSum.toFixed(1)},{c:'card-stable',v:team.stableAvg.toFixed(1)},{c:'card-count',v:team.count},{c:'card-ach',v:team.achCount}].forEach(function(it){var s=document.createElement('span');s.className=it.c;s.textContent=it.v;if(it.c==='card-name'){s.title='查看队伍详情';s.addEventListener('click',function(){openTeamDetail(card.dataset.team);});}info.appendChild(s);});
   card.appendChild(info);
   var badges=document.createElement('div');badges.className='card-badges';
   var fcomps=getFilteredComps();
@@ -164,6 +165,21 @@ function renderCard(team){
     badges.appendChild(b);
   })(fcomps[k]);}
   card.appendChild(badges);app.appendChild(card);
+}
+
+// 跳转到队伍详情页
+function openTeamDetail(tname){
+  document.querySelectorAll('.tab-btn').forEach(function(b){b.classList.remove('active');});
+  document.querySelectorAll('.tab-content').forEach(function(c){c.classList.remove('active');});
+  var btn=document.querySelector('.tab-btn[data-tab="tab2"]');
+  if(btn)btn.classList.add('active');
+  document.getElementById('tab2').classList.add('active');
+  document.getElementById('fabBtn').style.display='';
+  document.getElementById('simPanel').classList.remove('show');
+  var sel=document.getElementById('teamSelect');
+  sel.value=tname;
+  buildTeamHistory(tname);
+  window.scrollTo(0,0);
 }
 
 // 移动端双面板
@@ -214,6 +230,7 @@ function buildMobileBoard(){
     ['card-rank','card-name','card-total'].forEach(function(cls){
       var el=document.createElement('span');el.className=cls;
       el.textContent=card.querySelector('.'+cls).textContent;
+      if(cls==='card-name'){el.addEventListener('click',function(){openTeamDetail(card.dataset.team);});}
       left.appendChild(el);
     });
     leftRow.appendChild(left);

@@ -135,9 +135,13 @@ body {
 .tw .card-total { color: var(--c-card); }
 .tw .card-front { color: var(--rnull-fg); }
 .tw .card-stable { color: var(--rnull-fg); }
+.tw .card-count { color: var(--rnull-fg); }
+.tw .card-ach { color: var(--rnull-fg); }
 .card-rank  { width: 44px; font-size: 17px; font-weight: 700; color: var(--tw-bg); }
 .card-name  { width: 214px; font-size: 15px; font-weight: 500; color: var(--c-text);
               overflow: hidden; text-overflow: ellipsis; white-space: nowrap; padding: 0 8px; text-align: left; }
+.card-name { cursor: pointer; }
+.card-name:hover { text-decoration: underline; }
 .card-total { width: 68px; font-size: 15px; font-weight: 600; color: var(--c-text); }
 .card-front { width: 68px; font-size: 15px; font-weight: 500; color: var(--c-subtle); }
 .card-stable{ width: 68px; font-size: 15px; font-weight: 500; color: var(--c-subtle); }
@@ -696,7 +700,6 @@ body {
       <div class="tab3-wrap">
         <div class="sel-row"><label>选择比赛：</label><select id="compSelect"></select></div>
         <div id="compDetail"></div>
-        <div class="chart-wrap" style="margin-top:20px;"><canvas id="comparisonChart"></canvas></div>
       </div>
     </div>
 
