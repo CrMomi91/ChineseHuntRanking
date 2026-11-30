@@ -43,7 +43,7 @@
     },
     "US-TC": {
       "rank": 1,
-      "time": null
+      "time": "26:02:23"
     },
     "ZJUPH1": {
       "rank": 1,
@@ -106,7 +106,7 @@
     },
     "US-TC": {
       "rank": 3,
-      "time": null
+      "time": "32:13:51"
     },
     "ZJUPH1": {
       "rank": 7,
@@ -172,7 +172,7 @@
     },
     "US-TC": {
       "rank": 69,
-      "time": null
+      "time": "103:14:09"
     },
     "ZJUPH1": {
       "rank": 2,
@@ -258,7 +258,7 @@
     },
     "US-TC": {
       "rank": 6,
-      "time": null
+      "time": "35:30:14"
     },
     "ZJUPH1": {
       "rank": 9,
@@ -318,7 +318,10 @@
       "time": "25:56"
     },
     "P&KU3b": null,
-    "CCBC17": null
+    "CCBC17": {
+      "rank": 48,
+      "time": "119.90"
+    }
   },
   "Reviver Team": {
     "P&KU1": null,
@@ -349,7 +352,7 @@
     },
     "US-TC": {
       "rank": 4,
-      "time": null
+      "time": "33:00:23"
     },
     "ZJUPH1": {
       "rank": 4,
@@ -472,7 +475,7 @@
     },
     "US-TC": {
       "rank": 15,
-      "time": null
+      "time": "49:27:58"
     },
     "ZJUPH1": {
       "rank": 11,
@@ -672,7 +675,7 @@
     },
     "US-TC": {
       "rank": 7,
-      "time": null
+      "time": "42:04:33"
     },
     "ZJUPH1": {
       "rank": 3,
@@ -764,7 +767,7 @@
     },
     "US-TC": {
       "rank": 5,
-      "time": null
+      "time": "34:10:26"
     },
     "ZJUPH1": {
       "rank": 8,
@@ -815,7 +818,7 @@
     },
     "US-TC": {
       "rank": 2,
-      "time": null
+      "time": "30:32:29"
     },
     "ZJUPH1": {
       "rank": 4,
@@ -904,7 +907,7 @@
     },
     "US-TC": {
       "rank": 10,
-      "time": null
+      "time": "46:16:47"
     },
     "ZJUPH1": {
       "rank": 6,
@@ -940,7 +943,7 @@
     },
     "US-TC": {
       "rank": 11,
-      "time": null
+      "time": "47:37:02"
     },
     "ZJUPH1": {
       "rank": 43,
@@ -954,7 +957,10 @@
       "rank": 26,
       "time": "119:48:32"
     },
-    "CCBC17": null
+    "CCBC17": {
+      "rank": 59,
+      "time": "127.53"
+    }
   },
   "看看题": {
     "P&KU1": null,
@@ -976,16 +982,18 @@
     },
     "US-TC": {
       "rank": 7,
-      "time": null
+      "time": "42:04:33"
     },
     "ZJUPH1": {
       "rank": 3,
       "time": null
     },
-    "SECO2": null,
+    "SECO2": {
+      "staff": true
+    },
     "P&KU3b": {
-      "rank": 77,
-      "time": "184:52:56"
+      "rank": 6,
+      "time": "74:04:45"
     },
     "CCBC17": {
       "rank": 12,
@@ -1025,7 +1033,7 @@
     },
     "US-TC": {
       "rank": 20,
-      "time": null
+      "time": "54:03:40"
     },
     "ZJUPH1": {
       "staff": true
@@ -1050,8 +1058,8 @@
     "GnPH": null,
     "CCBC16": null,
     "US-TC": {
-      "rank": 37,
-      "time": null
+      "rank": 30,
+      "time": "68:37:39"
     },
     "ZJUPH1": {
       "rank": 30,
@@ -1093,7 +1101,7 @@
     },
     "US-TC": {
       "rank": 43,
-      "time": null
+      "time": "77:35:49"
     },
     "ZJUPH1": {
       "rank": 26,
@@ -1135,7 +1143,7 @@
     },
     "US-TC": {
       "rank": 8,
-      "time": null
+      "time": "44:57:31"
     },
     "ZJUPH1": {
       "rank": 16,
@@ -1149,7 +1157,10 @@
       "rank": 9,
       "time": "78:56:59"
     },
-    "CCBC17": null
+    "CCBC17": {
+      "rank": 58,
+      "time": "127.49"
+    }
   },
   "深色墨点": {
     "P&KU1": null,
@@ -1177,7 +1188,7 @@
     },
     "US-TC": {
       "rank": 42,
-      "time": null
+      "time": "77:22:55"
     },
     "ZJUPH1": {
       "rank": 55,
@@ -1191,7 +1202,10 @@
       "rank": 56,
       "time": "157:58:11"
     },
-    "CCBC17": null
+    "CCBC17": {
+      "rank": 47,
+      "time": "119.82"
+    }
   },
   "Puzzlesweeper": {
     "P&KU1": null,
@@ -1242,7 +1256,10 @@
       "rank": 34,
       "time": "126:43:59"
     },
-    "CCBC17": null
+    "CCBC17": {
+      "rank": 157,
+      "time": "211.87"
+    }
   },
   "Not A Hunter": {
     "P&KU1": null,
@@ -1329,7 +1346,7 @@
     },
     "US-TC": {
       "rank": 22,
-      "time": null
+      "time": "57:28:57"
     },
     "ZJUPH1": {
       "rank": 25,
@@ -1438,7 +1455,7 @@
       "time": "76.53"
     }
   },
-  "队名包含不适宜内容": {
+  "闯关者": {
     "P&KU1": null,
     "CCBC12": null,
     "P&KU2": {
@@ -1527,7 +1544,7 @@
     },
     "US-TC": {
       "rank": 55,
-      "time": null
+      "time": "91:51:10"
     },
     "ZJUPH1": {
       "rank": 28,
@@ -1541,7 +1558,10 @@
       "rank": 72,
       "time": "181:30:26"
     },
-    "CCBC17": null
+    "CCBC17": {
+      "rank": 83,
+      "time": "163.99"
+    }
   },
   "一车面包人": {
     "P&KU1": null,
@@ -1626,12 +1646,15 @@
     },
     "US-TC": {
       "rank": 109,
-      "time": null
+      "time": "166:42:06"
     },
     "ZJUPH1": null,
     "SECO2": null,
     "P&KU3b": null,
-    "CCBC17": null
+    "CCBC17": {
+      "rank": 174,
+      "time": "215.80"
+    }
   },
   "幼齒": {
     "P&KU1": null,
@@ -1709,7 +1732,10 @@
       "rank": 110,
       "time": "209:37:05"
     },
-    "CCBC17": null
+    "CCBC17": {
+      "rank": 154,
+      "time": "211.26"
+    }
   },
   "有道法体育慕课答案": {
     "P&KU1": {
@@ -1878,7 +1904,7 @@
     },
     "US-TC": {
       "rank": 26,
-      "time": null
+      "time": "61:35:24"
     },
     "ZJUPH1": {
       "rank": 33,
@@ -1889,7 +1915,10 @@
       "rank": 28,
       "time": "120:50:07"
     },
-    "CCBC17": null
+    "CCBC17": {
+      "rank": 128,
+      "time": "197.79"
+    }
   },
   "Omega5": {
     "P&KU1": null,
@@ -1926,7 +1955,7 @@
     },
     "US-TC": {
       "rank": 35,
-      "time": null
+      "time": "71:56:48"
     },
     "ZJUPH1": null,
     "SECO2": null,
@@ -1962,7 +1991,7 @@
     },
     "US-TC": {
       "rank": 16,
-      "time": null
+      "time": "49:34:49"
     },
     "ZJUPH1": null,
     "SECO2": null,
@@ -2010,7 +2039,7 @@
     },
     "US-TC": {
       "rank": 178,
-      "time": null
+      "time": "307:14:10"
     },
     "ZJUPH1": null,
     "SECO2": null,
@@ -2061,7 +2090,7 @@
     },
     "US-TC": {
       "rank": 28,
-      "time": null
+      "time": "67:53:24"
     },
     "ZJUPH1": {
       "rank": 12,
@@ -2100,7 +2129,7 @@
     },
     "US-TC": {
       "rank": 18,
-      "time": null
+      "time": "51:09:07"
     },
     "ZJUPH1": {
       "rank": 15,
