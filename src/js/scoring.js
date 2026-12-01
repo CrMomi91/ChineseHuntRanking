@@ -30,12 +30,12 @@ function fmtTime(t){
     var parts=t.split(':');var h=parseInt(parts[0]),m=parseInt(parts[1]);
     if(parts.length>2)m+=Math.round(parseInt(parts[2])/60);
     if(m>=60){h+=Math.floor(m/60);m=m%60;}
-    return h+':'+(m<10?'0':'')+m;
+    return h+'时'+(m<10?'0':'')+m+'分';
   }
   if(/^\d+\.\d+$/.test(t)){
     var d=parseFloat(t);var h=Math.floor(d);var m=Math.round((d-h)*60);
     if(m>=60){h+=Math.floor(m/60);m=m%60;}
-    return h+':'+(m<10?'0':'')+m;
+    return h+'时'+(m<10?'0':'')+m+'分';
   }
   return t;
 }
